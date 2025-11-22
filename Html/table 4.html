@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Employee Table</title>
+        <style>
+            table,th,td{
+                border: 2px solid black;
+                border-collapse: collapse;
+                text-align: left;  
+                padding-left: 10px; 
+                padding-right: 10px;
+            }
+            tr:nth-child(odd){
+                    background-color: yellow;
+                
+                }
+        </style>
+    </head>
+    <body>
+        <h1 style="text-align: center;">Employee Table</h1>
+        <table style="width: 100%;">
+            <tr>
+                <th style="text-align: left;">Department</th>
+                <th style="text-align: left;">Name</th>
+                <th style="text-align: left;">E-mail</th>
+                <th style="text-align: left;">Years of service</th>
+            </tr>
+            <tr;">
+                <th rowspan="3" style="text-align: left;">Editorial</th>
+                <td>joel murach</td>
+                <td>joelmurach@yahoo.com</td>
+                <td style="text-align: right;" style="text-align: right;">22</td>
+
+            </tr>
+            <tr> 
+                <td >Anne Bohm</td>
+                <td>amne@murach.com</td>
+                <td style="text-align: right;" >34</td>
+            </tr>
+            <tr>
+                <td>zak ruvalcaba</td>
+                <td>zak@modulemedia.com</td>
+                <td style="text-align: right;">4</td>
+            </tr>
+            <tr  >
+                <th rowspan="2" style="background-color: white;">marketing</th>
+                <td style=>judy taylor</td>
+                <td style=>judy @murach.com</td>
+                <td style="text-align: right;">39</td>
+            </tr>
+            <tr>
+                <td>cyndi vasquez</td>
+                <td>cyndi@murach.com</td>
+                <td style="text-align: right;">10</td>
+            </tr>
+            <tr>
+                <th rowspan="2" style="background-color: white;"> Customer Service</th>
+                <td style=>kelly slivkoff</td>
+                <td style=>kelly@murach.com</td>
+                <td style="text-align: right;">25</td>
+            </tr>
+            <tr>
+                <td>juliette baylon</td>
+                <td>juliette@murach.com</td>
+                <td style="text-align: right;">1</td>
+            </tr>
+            <tr>
+                <th colspan="3" style="text-align: right;">Total Years Service</th>
+                <th style="text-align: right;">105</th>
+            </tr>
+
+        </table>
+    </body>
+</html>
